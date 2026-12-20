@@ -5,7 +5,7 @@
 <br/>
 
 <details>
-  <summary><b>📂 Open Directory — Quick Links to Repositories</b></summary>
+  <summary><b>Quick Links to Repositories</b></summary>
   <br/>
 
 | Repository | Language | Category |
