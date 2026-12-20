@@ -183,7 +183,7 @@
 
       <g transform="translate(18, 28)">
         <rect x="0" y="0" width="64" height="34" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
-        <text x="32" y="22" font-size="12" font-weight="bold" fill="#0089ad" text-anchor="middle">Go</text>
+        <text x="32" y="22" font-size="12" font-weight="bold" fill="#0089ad" text-anchor="middle">GCloud</text>
       </g>
       <g transform="translate(92, 28)">
         <rect x="0" y="0" width="84" height="34" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
