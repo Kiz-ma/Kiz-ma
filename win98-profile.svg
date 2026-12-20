@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580" font-family="Tahoma, 'MS Sans Serif', 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <!-- Classic Windows 98 active titlebar gradient -->
+    <linearGradient id="win98Title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000080"/>
+      <stop offset="100%" stop-color="#1084d0"/>
+    </linearGradient>
+    <linearGradient id="win98Inactive" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#808080"/>
+      <stop offset="100%" stop-color="#b5b5b5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Windows 98 Teal Desktop -->
+  <rect x="0" y="0" width="900" height="546" fill="#008080"/>
+
+  <!-- Desktop Icons (Left Column) -->
+  <!-- Icon 1: My Computer -->
+  <g transform="translate(26, 22)">
+    <rect x="10" y="2" width="28" height="22" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+    <rect x="13" y="5" width="22" height="14" fill="#008080"/>
+    <rect x="16" y="25" width="16" height="4" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+    <rect x="11" y="29" width="26" height="5" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+    <text x="24" y="48" font-size="11" fill="#ffffff" text-anchor="middle">My Computer</text>
+  </g>
+
+  <!-- Icon 2: Cloud & DevOps -->
+  <g transform="translate(26, 100)">
+    <polygon points="8,10 20,10 23,14 40,14 40,34 8,34" fill="#f7d86c" stroke="#000" stroke-width="1"/>
+    <line x1="8" y1="16" x2="40" y2="16" stroke="#fff" stroke-width="1"/>
+    <text x="24" y="48" font-size="11" fill="#ffffff" text-anchor="middle">Cloud &amp; Ops</text>
+  </g>
+
+  <!-- Icon 3: Web & APIs -->
+  <g transform="translate(26, 178)">
+    <polygon points="8,10 20,10 23,14 40,14 40,34 8,34" fill="#f7d86c" stroke="#000" stroke-width="1"/>
+    <line x1="8" y1="16" x2="40" y2="16" stroke="#fff" stroke-width="1"/>
+    <text x="24" y="48" font-size="11" fill="#ffffff" text-anchor="middle">Web &amp; APIs</text>
+  </g>
+
+  <!-- Icon 4: Recycle Bin -->
+  <g transform="translate(26, 256)">
+    <polygon points="14,10 34,10 31,34 17,34" fill="#d8e4e8" stroke="#000" stroke-width="1"/>
+    <rect x="12" y="7" width="24" height="3" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+    <line x1="20" y1="13" x2="21" y2="31" stroke="#808080" stroke-width="1"/>
+    <line x1="24" y1="13" x2="24" y2="31" stroke="#808080" stroke-width="1"/>
+    <line x1="28" y1="13" x2="27" y2="31" stroke="#808080" stroke-width="1"/>
+    <text x="24" y="48" font-size="11" fill="#ffffff" text-anchor="middle">Recycle Bin</text>
+  </g>
+
+  <!-- Icon 5: readme.txt -->
+  <g transform="translate(26, 334)">
+    <rect x="12" y="6" width="24" height="28" fill="#ffffff" stroke="#000" stroke-width="1"/>
+    <line x1="16" y1="12" x2="32" y2="12" stroke="#000080" stroke-width="1.5"/>
+    <line x1="16" y1="17" x2="32" y2="17" stroke="#808080" stroke-width="1"/>
+    <line x1="16" y1="22" x2="30" y2="22" stroke="#808080" stroke-width="1"/>
+    <line x1="16" y1="27" x2="26" y2="27" stroke="#808080" stroke-width="1"/>
+    <text x="24" y="48" font-size="11" fill="#ffffff" text-anchor="middle">README.txt</text>
+  </g>
+
+  <!-- Main Window: Kiz-ma - About Me (Notepad / Explorer hybrid) -->
+  <g transform="translate(116, 28)">
+    <!-- Outer frame & Win98 3D bevel -->
+    <rect x="0" y="0" width="748" height="476" fill="#c0c0c0"/>
+    <!-- Highlight top/left -->
+    <line x1="0" y1="0" x2="748" y2="0" stroke="#dfdfdf" stroke-width="2"/>
+    <line x1="0" y1="0" x2="0" y2="476" stroke="#dfdfdf" stroke-width="2"/>
+    <line x1="2" y1="2" x2="746" y2="2" stroke="#ffffff" stroke-width="1"/>
+    <line x1="2" y1="2" x2="2" y2="474" stroke="#ffffff" stroke-width="1"/>
+    <!-- Shadow bottom/right -->
+    <line x1="0" y1="476" x2="748" y2="476" stroke="#000000" stroke-width="2"/>
+    <line x1="748" y1="0" x2="748" y2="476" stroke="#000000" stroke-width="2"/>
+    <line x1="2" y1="474" x2="746" y2="474" stroke="#808080" stroke-width="1"/>
+    <line x1="746" y1="2" x2="746" y2="474" stroke="#808080" stroke-width="1"/>
+
+    <!-- Active Title Bar -->
+    <rect x="4" y="4" width="740" height="26" fill="url(#win98Title)"/>
+    <!-- Small icon -->
+    <rect x="10" y="9" width="16" height="16" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+    <rect x="12" y="11" width="12" height="9" fill="#008080"/>
+    <text x="32" y="21" font-size="12" font-weight="bold" fill="#ffffff">C:\Users\Kiz-ma\About_Me.exe</text>
+
+    <!-- Window Control Buttons -->
+    <!-- Minimize -->
+    <g transform="translate(682, 8)">
+      <rect x="0" y="0" width="18" height="17" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+      <line x1="1" y1="1" x2="17" y2="1" stroke="#fff" stroke-width="1"/>
+      <line x1="1" y1="1" x2="1" y2="16" stroke="#fff" stroke-width="1"/>
+      <rect x="4" y="12" width="9" height="2" fill="#000"/>
+    </g>
+    <!-- Maximize -->
+    <g transform="translate(702, 8)">
+      <rect x="0" y="0" width="18" height="17" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+      <line x1="1" y1="1" x2="17" y2="1" stroke="#fff" stroke-width="1"/>
+      <line x1="1" y1="1" x2="1" y2="16" stroke="#fff" stroke-width="1"/>
+      <rect x="4" y="4" width="10" height="9" fill="none" stroke="#000" stroke-width="1.5"/>
+      <line x1="4" y1="5" x2="14" y2="5" stroke="#000" stroke-width="2"/>
+    </g>
+    <!-- Close -->
+    <g transform="translate(722, 8)">
+      <rect x="0" y="0" width="18" height="17" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+      <line x1="1" y1="1" x2="17" y2="1" stroke="#fff" stroke-width="1"/>
+      <line x1="1" y1="1" x2="1" y2="16" stroke="#fff" stroke-width="1"/>
+      <line x1="5" y1="4" x2="13" y2="12" stroke="#000" stroke-width="1.8"/>
+      <line x1="13" y1="4" x2="5" y2="12" stroke="#000" stroke-width="1.8"/>
+    </g>
+
+    <!-- Menu Bar -->
+    <text x="12" y="48" font-size="11" fill="#000000">File    Edit    View    Go    Favorites    Help</text>
+    <line x1="6" y1="55" x2="742" y2="55" stroke="#808080" stroke-width="1"/>
+    <line x1="6" y1="56" x2="742" y2="56" stroke="#ffffff" stroke-width="1"/>
+
+    <!-- Inner Sunken Content Pane (White) -->
+    <rect x="10" y="64" width="728" height="378" fill="#ffffff" stroke="#808080" stroke-width="1"/>
+    <line x1="10" y1="64" x2="738" y2="64" stroke="#000000" stroke-width="1"/>
+    <line x1="10" y1="64" x2="10" y2="442" stroke="#000000" stroke-width="1"/>
+
+    <!-- Header Banner inside window -->
+    <rect x="22" y="76" width="704" height="72" fill="#000080"/>
+    <text x="38" y="106" font-size="22" font-weight="bold" fill="#ffffff">Hey, I'm Kiz-ma!</text>
+    <text x="38" y="130" font-size="12" fill="#dfdfdf">I build web apps, tinker with APIs, and try to keep servers &amp; cloud infra from catching fire.</text>
+
+    <!-- Two Column Section: Skills -->
+    <!-- Left Card: Cloud, DevOps & Infra -->
+    <g transform="translate(22, 162)">
+      <rect x="0" y="0" width="344" height="190" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+      <line x1="1" y1="1" x2="343" y2="1" stroke="#fff" stroke-width="1"/>
+      <line x1="1" y1="1" x2="1" y2="189" stroke="#fff" stroke-width="1"/>
+      <rect x="4" y="4" width="336" height="22" fill="#000080"/>
+      <text x="12" y="19" font-size="11" font-weight="bold" fill="#ffffff">C:\Skills\Cloud_and_DevOps</text>
+
+      <rect x="10" y="34" width="324" height="146" fill="#ffffff" stroke="#808080" stroke-width="1"/>
+      <text x="20" y="54" font-size="11" font-weight="bold" fill="#000080">Infrastructure &amp; Automation</text>
+      <text x="20" y="74" font-size="11" fill="#000000">• Terraform / HCL  — voyager</text>
+      <text x="20" y="94" font-size="11" fill="#000000">• Go cloud tooling — cloud-cartographer</text>
+      <text x="20" y="114" font-size="11" fill="#000000">• Python &amp; GitOps  — gitops-galaxy</text>
+      <text x="20" y="134" font-size="11" fill="#000000">• Clusters         — cluster-chronicles</text>
+      <text x="20" y="154" font-size="11" fill="#000000">• Shell &amp; servers  — server-sorcery-101,</text>
+      <text x="125" y="170" font-size="11" fill="#000000">infrastructure-insight</text>
+    </g>
+
+    <!-- Right Card: Web, APIs & JS/TS -->
+    <g transform="translate(382, 162)">
+      <rect x="0" y="0" width="344" height="190" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+      <line x1="1" y1="1" x2="343" y2="1" stroke="#fff" stroke-width="1"/>
+      <line x1="1" y1="1" x2="1" y2="189" stroke="#fff" stroke-width="1"/>
+      <rect x="4" y="4" width="336" height="22" fill="#000080"/>
+      <text x="12" y="19" font-size="11" font-weight="bold" fill="#ffffff">C:\Skills\Web_and_APIs</text>
+
+      <rect x="10" y="34" width="324" height="146" fill="#ffffff" stroke="#808080" stroke-width="1"/>
+      <text x="20" y="54" font-size="11" font-weight="bold" fill="#000080">Frontend, Backend &amp; Scripting</text>
+      <text x="20" y="74" font-size="11" fill="#000000">• TypeScript &amp; APIs — graphql</text>
+      <text x="20" y="94" font-size="11" fill="#000000">• TS apps           — match-me</text>
+      <text x="20" y="114" font-size="11" fill="#000000">• JS frontend       — frontend-framework</text>
+      <text x="20" y="134" font-size="11" fill="#000000">• Log sleuthing     — sherlock-logs</text>
+      <text x="20" y="154" font-size="11" fill="#000000">• Interactive JS    — racetrack, npc</text>
+    </g>
+
+    <!-- Bottom Tech Strip (Classic Win98 Group Box) -->
+    <g transform="translate(22, 366)">
+      <rect x="0" y="6" width="704" height="58" fill="#c0c0c0" stroke="#808080" stroke-width="1"/>
+      <rect x="10" y="0" width="96" height="14" fill="#ffffff"/>
+      <text x="14" y="11" font-size="11" font-weight="bold" fill="#000000">Installed Stack</text>
+
+      <!-- Mini Win98 Pill Buttons -->
+      <g transform="translate(18, 22)">
+        <rect x="0" y="0" width="66" height="26" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
+        <text x="33" y="17" font-size="11" font-weight="bold" fill="#00ADD8" text-anchor="middle">Go</text>
+      </g>
+      <g transform="translate(94, 22)">
+        <rect x="0" y="0" width="82" height="26" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
+        <text x="41" y="17" font-size="11" font-weight="bold" fill="#3776AB" text-anchor="middle">Python</text>
+      </g>
+      <g transform="translate(186, 22)">
+        <rect x="0" y="0" width="102" height="26" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
+        <text x="51" y="17" font-size="11" font-weight="bold" fill="#3178C6" text-anchor="middle">TypeScript</text>
+      </g>
+      <g transform="translate(298, 22)">
+        <rect x="0" y="0" width="100" height="26" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
+        <text x="50" y="17" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">JavaScript</text>
+      </g>
+      <g transform="translate(408, 22)">
+        <rect x="0" y="0" width="102" height="26" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
+        <text x="51" y="17" font-size="11" font-weight="bold" fill="#7B42BC" text-anchor="middle">HCL / TF</text>
+      </g>
+      <g transform="translate(520, 22)">
+        <rect x="0" y="0" width="76" height="26" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
+        <text x="38" y="17" font-size="11" font-weight="bold" fill="#2d6e18" text-anchor="middle">Shell</text>
+      </g>
+      <g transform="translate(606, 22)">
+        <rect x="0" y="0" width="80" height="26" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
+        <text x="40" y="17" font-size="11" font-weight="bold" fill="#E10098" text-anchor="middle">GraphQL</text>
+      </g>
+    </g>
+
+    <!-- Status Bar -->
+    <rect x="10" y="446" width="530" height="22" fill="#c0c0c0" stroke="#808080" stroke-width="1"/>
+    <text x="18" y="461" font-size="11" fill="#000000">12 public repository(s)</text>
+    <rect x="546" y="446" width="192" height="22" fill="#c0c0c0" stroke="#808080" stroke-width="1"/>
+    <text x="554" y="461" font-size="11" fill="#000000">My Computer</text>
+  </g>
+
+  <!-- Windows 98 Taskbar -->
+  <g transform="translate(0, 546)">
+    <rect x="0" y="0" width="900" height="34" fill="#c0c0c0"/>
+    <line x1="0" y1="0" x2="900" y2="0" stroke="#dfdfdf" stroke-width="2"/>
+    <line x1="0" y1="2" x2="900" y2="2" stroke="#ffffff" stroke-width="1"/>
+
+    <!-- Start Button -->
+    <g transform="translate(6, 5)">
+      <rect x="0" y="0" width="76" height="24" fill="#c0c0c0" stroke="#000" stroke-width="1"/>
+      <line x1="1" y1="1" x2="75" y2="1" stroke="#fff" stroke-width="1"/>
+      <line x1="1" y1="1" x2="1" y2="23" stroke="#fff" stroke-width="1"/>
+      <!-- Tiny Windows Flag -->
+      <rect x="8" y="6" width="5" height="5" fill="#ff0000"/>
+      <rect x="14" y="6" width="5" height="5" fill="#008000"/>
+      <rect x="8" y="12" width="5" height="5" fill="#0000ff"/>
+      <rect x="14" y="12" width="5" height="5" fill="#ffff00"/>
+      <text x="45" y="16" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">Start</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="90" y1="5" x2="90" y2="29" stroke="#808080" stroke-width="1"/>
+    <line x1="91" y1="5" x2="91" y2="29" stroke="#ffffff" stroke-width="1"/>
+
+    <!-- Active Taskbar Tab -->
+    <g transform="translate(98, 5)">
+      <rect x="0" y="0" width="190" height="24" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
+      <line x1="1" y1="1" x2="189" y2="1" stroke="#808080" stroke-width="1"/>
+      <line x1="1" y1="1" x2="1" y2="23" stroke="#808080" stroke-width="1"/>
+      <rect x="8" y="6" width="12" height="12" fill="#008080" stroke="#000" stroke-width="1"/>
+      <text x="26" y="16" font-size="11" font-weight="bold" fill="#000000">About_Me.exe</text>
+    </g>
+
+    <!-- System Tray & Clock -->
+    <g transform="translate(796, 5)">
+      <rect x="0" y="0" width="96" height="24" fill="#c0c0c0" stroke="#808080" stroke-width="1"/>
+      <line x1="1" y1="23" x2="95" y2="23" stroke="#fff" stroke-width="1"/>
+      <line x1="95" y1="1" x2="95" y2="23" stroke="#fff" stroke-width="1"/>
+      <text x="48" y="16" font-size="11" fill="#000000" text-anchor="middle">12:00 PM</text>
+    </g>
+  </g>
+</svg>
